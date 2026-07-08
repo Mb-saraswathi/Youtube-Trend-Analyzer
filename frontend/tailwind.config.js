@@ -1,0 +1,78 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  darkMode: 'class',
+  theme: {
+    extend: {
+      fontFamily: {
+        sans: ['Inter', 'system-ui', 'sans-serif'],
+      },
+      colors: {
+        brand: {
+          50:  '#f5f3ff',
+          100: '#ede9fe',
+          200: '#ddd6fe',
+          300: '#c4b5fd',
+          400: '#a78bfa',
+          500: '#8b5cf6',
+          600: '#7c3aed',
+          700: '#6d28d9',
+          800: '#5b21b6',
+          900: '#4c1d95',
+        },
+        accent: {
+          400: '#60a5fa',
+          500: '#3b82f6',
+          600: '#2563eb',
+        },
+        dark: {
+          900: '#080b14',
+          800: '#0d1117',
+          700: '#111827',
+          600: '#1a2236',
+          500: '#1e293b',
+          400: '#263044',
+          300: '#334155',
+        },
+      },
+      backgroundImage: {
+        'gradient-radial': 'radial-gradient(var(--tw-gradient-stops))',
+        'hero-gradient': 'linear-gradient(135deg, #080b14 0%, #0d1117 40%, #130a2a 100%)',
+        'card-gradient': 'linear-gradient(135deg, rgba(124,58,237,0.08) 0%, rgba(37,99,235,0.08) 100%)',
+        'glow-purple': 'radial-gradient(ellipse at center, rgba(124,58,237,0.3) 0%, transparent 70%)',
+      },
+      animation: {
+        'fade-in': 'fadeIn 0.5s ease-out forwards',
+        'slide-up': 'slideUp 0.5s ease-out forwards',
+        'slide-in-right': 'slideInRight 0.4s ease-out forwards',
+        'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+        'float': 'float 6s ease-in-out infinite',
+        'glow': 'glow 2s ease-in-out infinite alternate',
+        'shimmer': 'shimmer 2s linear infinite',
+        'count-up': 'countUp 1s ease-out forwards',
+        'spin-slow': 'spin 8s linear infinite',
+        'gradient-shift': 'gradientShift 4s ease infinite',
+        'agent-pulse': 'agentPulse 2s ease-in-out infinite',
+      },
+      keyframes: {
+        fadeIn: { from: { opacity: '0' }, to: { opacity: '1' } },
+        slideUp: { from: { opacity: '0', transform: 'translateY(20px)' }, to: { opacity: '1', transform: 'translateY(0)' } },
+        slideInRight: { from: { opacity: '0', transform: 'translateX(20px)' }, to: { opacity: '1', transform: 'translateX(0)' } },
+        float: { '0%, 100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(-12px)' } },
+        glow: { from: { boxShadow: '0 0 10px rgba(124,58,237,0.3)' }, to: { boxShadow: '0 0 30px rgba(124,58,237,0.7), 0 0 60px rgba(37,99,235,0.3)' } },
+        shimmer: { '0%': { backgroundPosition: '-200% 0' }, '100%': { backgroundPosition: '200% 0' } },
+        gradientShift: { '0%, 100%': { backgroundPosition: '0% 50%' }, '50%': { backgroundPosition: '100% 50%' } },
+        agentPulse: { '0%, 100%': { opacity: '1', transform: 'scale(1)' }, '50%': { opacity: '0.7', transform: 'scale(1.05)' } },
+      },
+      backdropBlur: { xs: '2px' },
+      boxShadow: {
+        'glass': '0 8px 32px 0 rgba(0, 0, 0, 0.37)',
+        'glow-sm': '0 0 15px rgba(124,58,237,0.4)',
+        'glow-md': '0 0 30px rgba(124,58,237,0.5)',
+        'glow-lg': '0 0 60px rgba(124,58,237,0.4), 0 0 120px rgba(37,99,235,0.2)',
+        'card': '0 4px 24px rgba(0,0,0,0.4)',
+      },
+    },
+  },
+  plugins: [],
+};
